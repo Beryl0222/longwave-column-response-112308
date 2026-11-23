@@ -115,9 +115,13 @@
         4.0,
         1.0
       ],
-      "bottom": [
+      "bottom_emission": [
         6.0,
         3.0
+      ],
+      "reflectance": [
+        0.35,
+        0.0
       ]
     },
     "B": {
@@ -125,9 +129,13 @@
         7.0,
         1.0
       ],
-      "bottom": [
+      "bottom_emission": [
         5.0,
         2.0
+      ],
+      "reflectance": [
+        0.0,
+        0.0
       ]
     }
   },
@@ -178,6 +186,12 @@
       "A",
       "up_window",
       2,
+      1
+    ],
+    [
+      "A",
+      "ground_up_window",
+      0,
       1
     ]
   ],
